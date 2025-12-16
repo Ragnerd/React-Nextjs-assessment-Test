@@ -106,7 +106,7 @@ export default function Footer() {
 
           {/* Payment cards */}
           <div className="mt-4 flex items-center gap-4 md:mt-0">
-            <Image src="/cards/visa.jpg" alt="Visa" width={36} height={30} />
+            <Image src="/cards/VISA.jpg" alt="Visa" width={36} height={30} />
             <Image
               src="/cards/mastercard.jpg"
               alt="Mastercard"
